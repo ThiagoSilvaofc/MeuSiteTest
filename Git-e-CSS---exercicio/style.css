@@ -1,0 +1,34 @@
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h2 {
+    color: #e2e8f0;
+}
+button {
+    padding: 10px;
+}
+button:hover{ /* 15*/
+    width: 10%;
+}
+.cartao p{ /* 16*/
+    background-color:#f1f5f9;
+}
+.nav a{ /* 17*/
+    font-weight: bold;
+}
+
+ /* Atividades 7,8,9 */
+ 
+ .cartao{
+    width: 90%;
+ }
+
+ h2{
+    line-height: 1.8;
+ }
+
+ button{
+     cursor: pointer;
+ }
+ 
